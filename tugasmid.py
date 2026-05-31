@@ -1,9 +1,3 @@
-"""
-Perbandingan Kriptografi Simetris (AES) dan Asimetris (RSA)
-Disusun oleh : Gandi Afriyadi | 105841107124 | 4B Informatika
-Universitas Muhammadiyah Makassar | 2026/2027
-"""
-
 import time
 from cryptography.fernet import Fernet
 from cryptography.hazmat.primitives.asymmetric import rsa, padding
